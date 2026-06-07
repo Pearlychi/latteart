@@ -287,6 +287,14 @@ function openPatternModal(id) {
     
     // 填充資料
     activeModalIframe.src = pattern.videoUrl;
+
+    // 解析 YouTube 影片 ID 並設定備用直接觀看連結
+    const rawVideoId = pattern.videoUrl.split('/').pop().split('?')[0];
+    const backupLink = document.getElementById("modal-backup-link");
+    if (backupLink) {
+        backupLink.href = `https://www.youtube.com/watch?v=${rawVideoId}`;
+    }
+    
     document.getElementById("modal-pattern-title").innerText = pattern.name;
     
     const badge = document.getElementById("modal-badge");
