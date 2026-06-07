@@ -294,6 +294,13 @@ function openPatternModal(id) {
     if (backupLink) {
         backupLink.href = `https://www.youtube.com/watch?v=${rawVideoId}`;
     }
+
+    // 設定 Bilibili 搜尋連結，自動帶入拉花圖案名稱的中文部分
+    const cleanPatternName = pattern.name.split(' (')[0];
+    const bilibiliLink = document.getElementById("modal-bilibili-link");
+    if (bilibiliLink) {
+        bilibiliLink.href = `https://search.bilibili.com/all?keyword=${encodeURIComponent("咖啡拉花 " + cleanPatternName)}`;
+    }
     
     document.getElementById("modal-pattern-title").innerText = pattern.name;
     
