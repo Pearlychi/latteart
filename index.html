@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latte Art 職人拉花學院 | 溫馨日式手作教學</title>
+    <!-- Google Fonts: 引入 Outfit 與 Noto Sans TC -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;700&family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome 圖標 -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 浮動導覽列 -->
+    <nav id="main-nav" class="glass-nav">
+        <div class="nav-container">
+            <a href="#hero" class="nav-logo">
+                <i class="fa-solid fa-mug-hot"></i> LatteArt
+            </a>
+            <ul class="nav-links">
+                <li><a href="#steaming-section"><i class="fa-solid fa-wind"></i> 打奶泡指南</a></li>
+                <li><a href="#patterns-section"><i class="fa-solid fa-wand-magic-sparkles"></i> 十大拉花地圖</a></li>
+                <li><a href="#timer-section"><i class="fa-solid fa-stopwatch"></i> 節奏計時器</a></li>
+                <li><a href="#diagnose-section"><i class="fa-solid fa-circle-question"></i> 失敗診斷室</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero 歡迎區 -->
+    <header id="hero" class="hero-section">
+        <div class="hero-blur-bg-1"></div>
+        <div class="hero-blur-bg-2"></div>
+        <div class="hero-content-card">
+            <span class="hero-subtitle">手作咖啡的視覺美學</span>
+            <h1 class="hero-title">一杯完美的拉花，從了解物理學開始</h1>
+            <p class="hero-description">
+                您是不是也覺得拉花圖案總是糊成一團、或是奶泡打得像棉花糖一樣粗？我們為您整理了職人級的奶泡黃金定位指南、10 大經典拉花步驟，並首創「打奶泡互動模擬器」，讓您用聲音與畫面抓準手勢！
+            </p>
+            <div class="hero-features-list">
+                <div class="hero-feature-item">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span><strong>10大熱門造型</strong><br>從初學到大師地圖</span>
+                </div>
+                <div class="hero-feature-item">
+                    <i class="fa-solid fa-wave-square"></i>
+                    <span><strong>實時動態模擬</strong><br>下點與頃角反饋</span>
+                </div>
+                <div class="hero-feature-item">
+                    <i class="fa-solid fa-stopwatch"></i>
+                    <span><strong>節奏練習輔助</strong><br>提示音引導節奏</span>
+                </div>
+            </div>
+            <div class="hero-buttons">
+                <a href="#steaming-section" class="btn btn-primary">開始學習打奶泡</a>
+                <a href="#patterns-section" class="btn btn-secondary">瀏覽十大圖案</a>
+            </div>
+        </div>
+        <div class="hero-image-container">
+            <img src="assets/hero.png" alt="咖啡拉花成品" class="hero-img">
+        </div>
+    </header>
+
+    <!-- 第一部分：打奶泡黃金定位指南 -->
+    <section id="steaming-section" class="section-container">
+        <div class="section-header">
+            <span class="section-badge">Step 1</span>
+            <h2 class="section-title">黃金奶泡科學與空間定位</h2>
+            <p class="section-subtitle">打奶泡不是感覺，是蒸汽角度與深度的物理學。先觀看職人影片，再透過模擬器實測您的角度！</p>
+        </div>
+
+        <div class="steaming-grid">
+            <!-- 左側：職人教學影片 -->
+            <div class="steaming-video-card">
+                <div class="card-title-bar">
+                    <i class="fa-solid fa-circle-play"></i> 職人實操影片教學
+                </div>
+                <div class="video-wrapper">
+                    <!-- 嵌入專業打奶泡教學影片 -->
+                    <iframe id="steaming-video" src="https://www.youtube.com/embed/jAlTbuZ9j-s" title="How to Steam Milk for Latte Art" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <div class="video-notes">
+                    <h4>💡 影片觀察重點：</h4>
+                    <ul>
+                        <li>注意打發（Stretching）時，那種規律輕微的<strong>「撕紙聲 (tse-tse)」</strong>。</li>
+                        <li>注意融合（Rolling）時，鋼杯微微傾斜，牛奶在鋼杯內形成高速漩渦的漩渦。</li>
+                        <li>注意關閉蒸汽時，手摸鋼杯底部的溫度感知（大約是剛好燙手的 60°C - 65°C）。</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- 右側：打奶泡互動模擬器 -->
+            <div class="steaming-simulator-card">
+                <div class="card-title-bar">
+                    <i class="fa-solid fa-gamepad"></i> 打奶泡黃金定位模擬器
+                </div>
+                
+                <div class="simulator-layout">
+                    <!-- Canvas 俯視圖定位區 -->
+                    <div class="simulator-canvas-area">
+                        <span class="canvas-label">鋼杯俯視圖（請用滑鼠/手指拖曳蒸汽棒圓點）</span>
+                        <div class="canvas-wrapper">
+                            <canvas id="steaming-canvas" width="260" height="260"></canvas>
+                        </div>
+                    </div>
+
+                    <!-- 滑桿調整區 -->
+                    <div class="simulator-controls">
+                        <div class="control-group">
+                            <label for="tilt-slider">
+                                <span><i class="fa-solid fa-rotate"></i> 鋼杯傾斜角度：</span>
+                                <span id="tilt-val" class="badge-value">20°</span>
+                            </label>
+                            <input type="range" id="tilt-slider" min="0" max="45" value="20" class="custom-slider">
+                            <div class="slider-ticks">
+                                <span>0° (水平)</span>
+                                <span>20° (黃金)</span>
+                                <span>45° (過斜)</span>
+                            </div>
+                        </div>
+
+                        <div class="control-group">
+                            <label for="depth-slider">
+                                <span><i class="fa-solid fa-arrows-up-down"></i> 蒸汽棒插入深度：</span>
+                                <span id="depth-val" class="badge-value">0.8 cm</span>
+                            </label>
+                            <input type="range" id="depth-slider" min="0" max="30" value="8" step="1" class="custom-slider">
+                            <div class="slider-ticks">
+                                <span>0 cm (太淺)</span>
+                                <span>0.8 cm (進氣)</span>
+                                <span>1.8 cm (融合)</span>
+                                <span>3.0 cm (太深)</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 實時模擬反饋診斷區 -->
+                <div id="sim-feedback" class="feedback-panel warning">
+                    <div class="feedback-icon">
+                        <i id="feedback-icon-class" class="fa-solid fa-triangle-exclamation"></i>
+                    </div>
+                    <div class="feedback-text">
+                        <h4 id="feedback-title">⚠️ 狀態：尚未開始模擬</h4>
+                        <p id="feedback-desc">請調整滑桿或拖曳蒸汽棒，即可模擬真實打奶泡水流漩渦與聲音！</p>
+                    </div>
+                </div>
+
+                <!-- 聲音模擬控制 -->
+                <div class="sound-control-bar">
+                    <button id="btn-audio-toggle" class="btn btn-audio">
+                        <i class="fa-solid fa-volume-high"></i> 啟動模擬聲效 (Web Audio)
+                    </button>
+                    <p class="audio-tip">利用 Web Audio 實時合成的聲效，會隨著您調整的深度和位置產生頻率與雜訊變化。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 第二部分：十大熱門拉花地圖 -->
+    <section id="patterns-section" class="section-container bg-warm-light">
+        <div class="section-header">
+            <span class="section-badge">Step 2</span>
+            <h2 class="section-title">十大熱門拉花造型指南</h2>
+            <p class="section-subtitle">點擊不同難度的分頁，解鎖十種熱門拉花。每種圖案均有專屬的「奶泡厚度」與「慢動作注奶影片」。</p>
+        </div>
+
+        <!-- 難度分類 Tabs -->
+        <div class="tabs-container">
+            <button class="tab-btn active" data-difficulty="all">全部圖案</button>
+            <button class="tab-btn" data-difficulty="easy"><span class="dot dot-easy"></span> 新手啟航</button>
+            <button class="tab-btn" data-difficulty="medium"><span class="dot dot-medium"></span> 高手進階</button>
+            <button class="tab-btn" data-difficulty="hard"><span class="dot dot-hard"></span> 大師創意</button>
+        </div>
+
+        <!-- 拉花卡片網格 -->
+        <div id="patterns-grid" class="patterns-grid">
+            <!-- 卡片由 app.js 動態渲染 -->
+        </div>
+    </section>
+
+    <!-- 拉花詳情 Modal 彈出視窗 -->
+    <div id="pattern-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-grid">
+                <div class="modal-left">
+                    <div class="modal-video-wrapper">
+                        <iframe id="modal-iframe" src="" title="Latte Art Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                    </div>
+                    <p class="modal-video-tip"><i class="fa-solid fa-info-circle"></i> 這是該拉花的慢動作手勢示範影片，可重複播放觀察細節。</p>
+                </div>
+                <div class="modal-right">
+                    <div class="modal-header">
+                        <span id="modal-badge" class="badge">難度</span>
+                        <h3 id="modal-pattern-title">圖案名稱</h3>
+                    </div>
+                    
+                    <div class="pattern-specs">
+                        <div class="spec-item">
+                            <span class="spec-label"><i class="fa-solid fa-layer-group"></i> 奶泡厚度需求</span>
+                            <span id="modal-foam-thickness" class="spec-value">偏薄 (0.5cm)</span>
+                        </div>
+                        <div class="spec-item">
+                            <span class="spec-label"><i class="fa-solid fa-clock"></i> 建議進氣時間</span>
+                            <span id="modal-stretching-time" class="spec-value">1 - 2 秒</span>
+                        </div>
+                    </div>
+
+                    <!-- 職人黃金口訣 -->
+                    <div class="modal-mnemonic-container">
+                        <span class="mnemonic-badge"><i class="fa-solid fa-microphone"></i> 職人黃金口訣</span>
+                        <div class="mnemonic-box">
+                            <i class="fa-solid fa-quote-left quote-icon"></i>
+                            <p id="modal-mnemonic-text">口訣載入中...</p>
+                        </div>
+                    </div>
+
+                    <div class="modal-instructions">
+                        <h4><i class="fa-solid fa-list-ol"></i> 實操步驟拆解：</h4>
+                        <div id="modal-steps-container" class="visual-steps-timeline">
+                            <!-- 步驟卡片動態載入 -->
+                        </div>
+                    </div>
+
+                    <div class="modal-pro-tip">
+                        <h4><i class="fa-solid fa-lightbulb"></i> 職人小撇步：</h4>
+                        <p id="modal-pro-tip-text">拉花技巧...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 第三部分：拉花練習節奏計時器 -->
+    <section id="timer-section" class="section-container">
+        <div class="section-header">
+            <span class="section-badge">Step 3</span>
+            <h2 class="section-title">拉花練習節奏計時器</h2>
+            <p class="section-subtitle">拉花就像彈琴，需要穩定的節奏。點擊開始，跟著畫面節奏倒數融合與注奶時間！</p>
+        </div>
+
+        <div class="timer-card">
+            <div class="timer-display-container">
+                <!-- 倒數圓環進度條 -->
+                <svg class="progress-ring" width="240" height="240">
+                    <circle class="progress-ring__circle-bg" stroke="#E6DED4" stroke-width="12" fill="transparent" r="100" cx="120" cy="120"/>
+                    <circle id="progress-ring-circle" class="progress-ring__circle" stroke="#6F4E37" stroke-width="12" fill="transparent" r="100" cx="120" cy="120"/>
+                </svg>
+                <div class="timer-text-overlay">
+                    <span id="timer-stage">準備練習</span>
+                    <span id="timer-time">00:00</span>
+                </div>
+            </div>
+
+            <div class="timer-presets">
+                <button class="preset-btn active" data-preset="thin">薄奶泡圖案 (Rosetta/Swan) 節奏</button>
+                <button class="preset-btn" data-preset="medium">中奶泡圖案 (Tulip) 節奏</button>
+                <button class="preset-btn" data-preset="thick">厚奶泡圖案 (Heart) 節奏</button>
+            </div>
+
+            <!-- 階段進度條 -->
+            <div class="stage-flow">
+                <div id="flow-stage-1" class="flow-step">
+                    <span class="step-num">1</span>
+                    <span class="step-txt">高處均勻融合</span>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                <div id="flow-stage-2" class="flow-step">
+                    <span class="step-num">2</span>
+                    <span class="step-txt">貼近杯口注奶</span>
+                </div>
+                <div class="flow-arrow"><i class="fa-solid fa-arrow-right"></i></div>
+                <div id="flow-stage-3" class="flow-step">
+                    <span class="step-num">3</span>
+                    <span class="step-txt">抬高收尾切線</span>
+                </div>
+            </div>
+
+            <div class="timer-controls">
+                <button id="btn-timer-start" class="btn btn-primary btn-large"><i class="fa-solid fa-play"></i> 開始練習</button>
+                <button id="btn-timer-reset" class="btn btn-secondary"><i class="fa-solid fa-undo"></i> 重置</button>
+            </div>
+            
+            <p class="timer-hint">練習提示：計時器會發出節奏提示音，幫助您在實際操作咖啡機時，掌握何時該壓低鋼杯開始拉圖案。</p>
+        </div>
+    </section>
+
+    <!-- 第四部分：常見失敗診斷室 -->
+    <section id="diagnose-section" class="section-container bg-warm-light">
+        <div class="section-header">
+            <span class="section-badge">Help</span>
+            <h2 class="section-title">拉花失敗診斷室</h2>
+            <p class="section-subtitle">練習時遇到挫折？選擇您目前碰到的拉花失敗症狀，讓我們為您提供即時診斷與改善配方。</p>
+        </div>
+
+        <div class="diagnose-card">
+            <div class="diagnose-selector-area">
+                <label for="diagnose-select">請選擇您遇到的狀況：</label>
+                <select id="diagnose-select" class="custom-select">
+                    <option value="" disabled selected>-- 請選擇您的拉花痛點 --</option>
+                    <option value="foam-too-thick">問題一：奶泡倒下去像一團棉花糖，圖案完全推不開</option>
+                    <option value="foam-too-thin">問題二：倒入牛奶時一片白花花，圖案浮不起來、線條散掉</option>
+                    <option value="foam-no-flow">問題三：倒到最後只剩下一坨白奶泡卡在鋼杯倒不出來</option>
+                    <option value="pattern-asymmetry">問題四：拉出來的圖案總是歪一邊、不對稱</option>
+                    <option value="no-contrast">問題五：圖案跟咖啡底色混在一起，邊界非常模糊不清晰</option>
+                    <option value="cut-fail">問題六：心型或鬱金香最後切線收尾時，圖案被拉成長條變形</option>
+                </select>
+            </div>
+
+            <div id="diagnose-result" class="diagnose-result-panel hidden">
+                <div class="result-header">
+                    <span class="result-badge"><i class="fa-solid fa-stethoscope"></i> 診斷結果</span>
+                    <h3 id="result-title">症狀分析</h3>
+                </div>
+
+                <!-- 失敗與成功對照卡片區 -->
+                <div class="diagnose-comparison-grid">
+                    <div class="comp-card bad">
+                        <div class="comp-card-header"><i class="fa-solid fa-circle-xmark"></i> ❌ 您的失敗特徵</div>
+                        <p id="comp-bad-desc">大氣泡多，泡綿厚硬像棉花糖。</p>
+                    </div>
+                    <div class="comp-card good">
+                        <div class="comp-card-header"><i class="fa-solid fa-circle-check"></i> ✅ 職人對照特徵</div>
+                        <p id="comp-good-desc">表面如濕油漆般光滑有緞面光澤，無肉眼可見氣泡。</p>
+                    </div>
+                </div>
+
+                <div class="result-content-grid">
+                    <div class="result-block block-cause">
+                        <h4><i class="fa-solid fa-triangle-exclamation"></i> 可能原因：</h4>
+                        <p id="result-cause">載入中...</p>
+                    </div>
+                    <div class="result-block block-solution">
+                        <h4><i class="fa-solid fa-hand-holding-medical"></i> 改善配方 (解決步驟)：</h4>
+                        <ol id="result-solutions-list">
+                            <!-- 動態載入 -->
+                        </ol>
+                    </div>
+                </div>
+                <div class="result-pro-tips">
+                    <h4><i class="fa-solid fa-lightbulb"></i> 黃金叮嚀：</h4>
+                    <p id="result-pro-tip">載入中...</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 頁尾 -->
+    <footer class="footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Latte Art 職人拉花學院. All rights reserved.</p>
+            <p class="footer-sub">由 Antigravity 團隊精心設計，專注於咖啡手藝的視覺與觸覺融合體驗。</p>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+</html>
