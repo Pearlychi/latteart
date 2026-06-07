@@ -9,7 +9,7 @@ const patternsData = [
         difficultyText: "新手啟航",
         desc: "拉花的起點，訓練注奶定位、流量控制與收尾切線，是所有圖案的根基。",
         img: "assets/heart.png",
-        videoUrl: "https://www.youtube.com/embed/20HxMMSqRyg",
+        videoUrl: "https://www.youtube.com/embed/SiefJJv-Qho",
         foamThickness: "🥛 偏厚 (1.2 - 1.5 cm)",
         stretchingTime: "長進氣 (5 - 6 秒)",
         mnemonic: "高處融合五分滿，杯嘴貼面大流量。定點推入小白圓，抬高拉細切下去。",
@@ -28,7 +28,7 @@ const patternsData = [
         difficultyText: "新手啟航",
         desc: "在同一直線上推入多個心型，考驗斷水與手部前推的爆發力與收放節奏。",
         img: "assets/stacked_hearts.png",
-        videoUrl: "https://www.youtube.com/embed/yd3Xqk0I7IY",
+        videoUrl: "https://www.youtube.com/embed/rDROa7tuz9w",
         foamThickness: "🥛 偏厚 (1.2 - 1.5 cm)",
         stretchingTime: "長進氣 (5 - 6 秒)",
         mnemonic: "融合少許留空間，後側推入大圓盤。斷水移步再推心，抬高一線切到底。",
@@ -47,7 +47,7 @@ const patternsData = [
         difficultyText: "新手啟航",
         desc: "利用雙圓奶泡為底，搭配巧克力醬與雕花針勾勒出超萌小熊，新手極易上手的創意拉花。",
         img: "assets/teddy_bear.png",
-        videoUrl: "https://www.youtube.com/embed/F9lS7N1R098",
+        videoUrl: "https://www.youtube.com/embed/y2O94_YhC-c",
         foamThickness: "🥛 偏厚 (1.2 - 1.5 cm)",
         stretchingTime: "長進氣 (5 - 6 秒)",
         mnemonic: "中央注入圓畫布，兩旁輕點耳生成。勾針點墨畫五官，香濃巧醬繪腮紅。",
@@ -66,7 +66,7 @@ const patternsData = [
         difficultyText: "高手進階",
         desc: "利用「分段堆疊」的技巧，將多層白色花瓣層層包覆，視覺效果高雅飽滿。",
         img: "assets/tulip.png",
-        videoUrl: "https://www.youtube.com/embed/V18qR4H9-oQ",
+        videoUrl: "https://www.youtube.com/embed/KqG0C5i5oGc",
         foamThickness: "🥛 中等 (1.0 - 1.2 cm)",
         stretchingTime: "中進氣 (3 - 4 秒)",
         mnemonic: "融合過半底打好，後側壓入大瓣苞。斷水前移套疊中，抬高拉細穿花梗。",
@@ -85,7 +85,7 @@ const patternsData = [
         difficultyText: "高手進階",
         desc: "利用多個半月形葉片交錯環繞堆疊，並在收尾時繞外圈收合，做出一朵在杯中綻放的立體玫瑰。",
         img: "assets/rose.png",
-        videoUrl: "https://www.youtube.com/embed/5-bIuhHoxe0",
+        videoUrl: "https://www.youtube.com/embed/hR-YgG3153M",
         foamThickness: "🥛 中等 (1.0 - 1.2 cm)",
         stretchingTime: "中進氣 (3 - 4 秒)",
         mnemonic: "融合半滿中心下，左右交錯推月瓣。花蕾心聚中央裡，外圍環描綻芬芳。",
@@ -104,7 +104,7 @@ const patternsData = [
         difficultyText: "高手進階",
         desc: "拉花的「王后」，藉由手腕極具規律的左右甩動，拉出如樹葉或羽毛般的細緻線條。",
         img: "assets/rosetta.png",
-        videoUrl: "https://www.youtube.com/embed/rZ3oX7_m05s",
+        videoUrl: "https://www.youtube.com/embed/E2fPJMkY0_Y",
         foamThickness: "🥛 偏薄 (0.5 - 0.8 cm)",
         stretchingTime: "短進氣 (1 - 2 秒)",
         mnemonic: "手腕規律輕搖擺，邊搖邊退線條開。杯前停留注小點，抬高切回梗自來。",
@@ -123,7 +123,7 @@ const patternsData = [
         difficultyText: "大師創意",
         desc: "大師級的經典作品。結合了 Rosetta 的擺幅作為鬃毛、推心手法作為馬頭，並拉出極細線條作為獨角，非常夢幻。",
         img: "assets/unicorn.png",
-        videoUrl: "https://www.youtube.com/embed/Z5wQ3U0X674",
+        videoUrl: "https://www.youtube.com/embed/cqgvhhdwJx0",
         foamThickness: "🥛 偏薄 (0.5 - 0.8 cm)",
         stretchingTime: "短進氣 (1 - 2 秒)",
         mnemonic: "左晃翅膀當鬃毛，右點大心化馬頭。細流拖拽勾雙耳，長獨角出神韻足。",
@@ -142,7 +142,7 @@ const patternsData = [
         difficultyText: "大師創意",
         desc: "拉花大師的必備技術。左側搖擺出羽毛（身體），右側畫出天鵝頸，頂端推心（頭部），考驗細膩度。",
         img: "assets/swan.png",
-        videoUrl: "https://www.youtube.com/embed/MhK7q7hO-3c",
+        videoUrl: "https://www.youtube.com/embed/m55ylEGqGmo",
         foamThickness: "🥛 偏薄 (0.5 - 0.8 cm)",
         stretchingTime: "短進氣 (1 - 2 秒)",
         mnemonic: "左搖翅膀鋪羽翼，右下拖線做腹肌。右上拉頸畫S形，頂推單心作頭依。",
@@ -161,7 +161,7 @@ const patternsData = [
         difficultyText: "大師創意",
         desc: "在同一個咖啡杯內拉出左右對稱、含情脈脈的兩隻天鵝，極度考驗構圖與出奶量分配。",
         img: "assets/double_swans.png",
-        videoUrl: "https://www.youtube.com/embed/KixQ4_M_f8U",
+        videoUrl: "https://www.youtube.com/embed/EVNGQc3BfvQ",
         foamThickness: "🥛 偏薄 (0.5 - 0.8 cm)",
         stretchingTime: "短進氣 (1 - 2 秒)",
         mnemonic: "融合稍淺防溢流，左右精準各半分。先拉左天鵝展翅，迅速對稱畫右身。",
@@ -180,10 +180,10 @@ const patternsData = [
         difficultyText: "大師創意",
         desc: "利用極長進氣打出的厚實乾奶泡，在咖啡上像雕塑一樣堆疊出貓咪形狀，萌度爆表！",
         img: "assets/cat3d.png",
-        videoUrl: "https://www.youtube.com/embed/xL8GZ1t295o",
+        videoUrl: "https://www.youtube.com/embed/qP5XCjKyHi8",
         foamThickness: "☁️ 極厚硬 (2.0 cm+)",
         stretchingTime: "極長進氣 (8 - 10 秒)",
-        mnemonic: "進氣打成乾泡綿，圓匙挖球堆頭臉。塑形爪耳小尾巴，雕針點睛畫線描。",
+        mnemonic: "進氣打成乾泡綿，圓匙挖球堆頭臉.塑形爪耳小尾巴，雕針點睛畫線描。",
         steps: [
             "正常融合倒入拿鐵至八分滿，此時表面會有一層均勻奶泡。",
             "用圓匙挖取鋼杯底部的硬質厚奶泡，在杯中央堆出一顆圓球（貓咪頭部）與小半圓（爪子）。",
@@ -295,12 +295,7 @@ function openPatternModal(id) {
         backupLink.href = `https://www.youtube.com/watch?v=${rawVideoId}`;
     }
 
-    // 設定 Bilibili 搜尋連結，自動帶入拉花圖案名稱的中文部分
-    const cleanPatternName = pattern.name.split(' (')[0];
-    const bilibiliLink = document.getElementById("modal-bilibili-link");
-    if (bilibiliLink) {
-        bilibiliLink.href = `https://search.bilibili.com/all?keyword=${encodeURIComponent("咖啡拉花 " + cleanPatternName)}`;
-    }
+
     
     document.getElementById("modal-pattern-title").innerText = pattern.name;
     
